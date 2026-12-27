@@ -54,7 +54,7 @@ export function Footer() {
               <ul className="mt-4 space-y-3 text-sm text-muted-foreground">
                 <li>
                   <a
-                    href="https://youtube.com/@321chess"
+                    href="https://www.youtube.com/@321chess"
                     target="_blank"
                     rel="noopener noreferrer"
                     className="hover:text-primary transition-colors"
